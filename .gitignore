@@ -1,6 +1,10 @@
-# Salesforce DX
-.sfdx/
+# This file is used for Git repositories to specify intentionally untracked files that Git should ignore. 
+# If you are not using git, you can delete this file. For more information see: https://git-scm.com/docs/gitignore
+# For useful gitignore templates see: https://github.com/github/gitignore
+
+# Salesforce cache
 .sf/
+.sfdx/
 .localdevserver/
 deploy-options.json
 
@@ -11,6 +15,7 @@ deploy-options.json
 coverage/
 
 # Logs
+logs
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -18,6 +23,9 @@ yarn-error.log*
 
 # Dependency directories
 node_modules/
+
+# ApexPMD cache
+.pmdCache
 
 # Eslint cache
 .eslintcache
@@ -33,51 +41,8 @@ $RECYCLE.BIN/
 
 # Local environment variables
 .env
-.env.local
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.project
-.settings/
-.classpath
-
-# Salesforce cache
-.sfdx-cache/
-
-# Scratch orgs
-.sfdx/orgs/
-config/project-scratch-def.json
-
-# JWT key files (NEVER commit these)
-*.key
-*.pem
-
-# Package directories
-packaged/
-packages/
-
-# Test results
-test-results/
-TestResults/
-
-# Claude AI
-.claude/
-
-# Backup files
-*.bak
-*.backup
-
-# Temp files
-tmp/
-temp/
+# Python Salesforce Functions
+**/__pycache__/
+**/.venv/
+**/venv/

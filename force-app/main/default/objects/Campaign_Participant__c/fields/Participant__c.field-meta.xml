@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Participant__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>The contact participating in the peer-to-peer campaign</description>
+    <externalId>false</externalId>
+    <label>Participant</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>P2P Campaigns</relationshipLabel>
+    <relationshipName>Campaign_Participants</relationshipName>
+    <required>true</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>
