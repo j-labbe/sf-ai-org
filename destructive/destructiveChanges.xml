@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <!-- Phase 2: Apex Classes -->
+    <types>
+        <members>DonationService</members>
+        <members>DonationService_Test</members>
+        <members>OpportunityTriggerHandler</members>
+        <members>OpportunityTriggerHandler_Test</members>
+        <members>PaymentGatewayService</members>
+        <members>PaymentRequest</members>
+        <members>PaymentResponse</members>
+        <members>RecurringDonationProcessor</members>
+        <members>RecurringDonationProcessor_Test</members>
+        <members>RecurringDonationScheduler</members>
+        <members>StripeGatewayService</members>
+        <members>StripeGatewayService_Test</members>
+        <members>StripeMockHttpResponse</members>
+        <name>ApexClass</name>
+    </types>
+    <!-- Phase 2: Trigger -->
+    <types>
+        <members>OpportunityTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <!-- Phase 2: Remote Site Setting -->
+    <types>
+        <members>Stripe_API</members>
+        <name>RemoteSiteSetting</name>
+    </types>
+    <!-- Phase 1: Opportunity Record Types -->
+    <types>
+        <members>Opportunity.One_Time_Donation</members>
+        <members>Opportunity.Recurring_Donation</members>
+        <members>Opportunity.Peer_to_Peer_Donation</members>
+        <name>RecordType</name>
+    </types>
+    <!-- Phase 1: Business Process -->
+    <types>
+        <members>Opportunity.Donation_Process</members>
+        <name>BusinessProcess</name>
+    </types>
+    <!-- Phase 1: Permission Sets -->
+    <types>
+        <members>Campaign_Manager</members>
+        <members>Donor_Data_Steward</members>
+        <members>Payment_Gateway_Administrator</members>
+        <name>PermissionSet</name>
+    </types>
+    <!-- Phase 1: Custom Fields on Opportunity -->
+    <types>
+        <members>Opportunity.Campaign_Participant__c</members>
+        <members>Opportunity.Donation_Type__c</members>
+        <members>Opportunity.Is_Anonymous__c</members>
+        <members>Opportunity.Payment_Gateway_ID__c</members>
+        <members>Opportunity.Payment_Method__c</members>
+        <members>Opportunity.Recurring_Donation__c</members>
+        <members>Opportunity.Tribute_Name__c</members>
+        <members>Opportunity.Tribute_Type__c</members>
+        <name>CustomField</name>
+    </types>
+    <!-- Phase 1: Custom Fields on Campaign -->
+    <types>
+        <members>Campaign.Campaign_End_Date__c</members>
+        <members>Campaign.Campaign_Start_Date__c</members>
+        <members>Campaign.Goal_Amount__c</members>
+        <members>Campaign.Is_P2P_Enabled__c</members>
+        <name>CustomField</name>
+    </types>
+    <!-- Phase 1: Custom Fields on Account -->
+    <types>
+        <members>Account.Account_Type__c</members>
+        <name>CustomField</name>
+    </types>
+    <!-- Phase 1 & 2: Custom Objects -->
+    <types>
+        <members>Recurring_Donation__c</members>
+        <members>Campaign_Participant__c</members>
+        <members>Payment_Transaction__c</members>
+        <members>Payment_Gateway_Config__mdt</members>
+        <name>CustomObject</name>
+    </types>
+    <version>65.0</version>
+</Package>
